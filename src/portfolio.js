@@ -372,6 +372,26 @@ export const certifications = [
     "subtitle": "freeCodeCamp · January 2026",
     "footerLink": []
   },
+{
+  "title": "Google Cloud — Foundations badge",
+  "subtitle": "Google Cloud · Credly",
+  "footerLink": [
+    {
+      "name": "View badge",
+      "url": "https://www.credly.com/badges/66b7d951-443e-409c-a4db-df34741501d3/public_url"
+    }
+  ]
+},
+{
+  "title": "Google Cloud — Additional badge",
+  "subtitle": "Google Cloud · Credly",
+  "footerLink": [
+    {
+      "name": "View badge",
+      "url": "https://www.credly.com/badges/9c9c9689-ed42-455e-bd73-9118742401bc/public_url"
+    }
+  ]
+},
   {
     "title": "Product and Brand Management",
     "subtitle": "NPTEL · November 2025",

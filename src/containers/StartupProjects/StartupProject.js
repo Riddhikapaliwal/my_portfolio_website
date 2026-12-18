@@ -60,13 +60,13 @@ export default function StartupProject({section = bigProjects, sectionId = "proj
                     >
                       {project.projectName}
                     </h5>
-                    <p
+                    {project.points ? <><ul className="project-points">{project.points.map(point => <li key={point}>{point}</li>)}</ul><p className="project-stack">{project.stack}</p></> : <p
                       className={
                         isDark ? "dark-mode card-subtitle" : "card-subtitle"
                       }
                     >
                       {project.projectDesc}
-                    </p>
+                    </p>}
                     {project.footerLink ? (
                       <div className="project-card-footer">
                         {project.footerLink.map((link, i) => {

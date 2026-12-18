@@ -116,7 +116,9 @@ export const bigProjects = {
   "projects": [
     {
       "projectName": "AppointMyDoctor",
-      "projectDesc": "Backend and full-stack contributions to a healthcare appointment platform.",
+      "points": ["Contributed REST APIs for appointments, doctor availability and notifications.","Worked on mobile redesign, feature development and API integration."],
+    "stack": "React Native · Node.js · PostgreSQL",
+    "projectDesc": "Backend and full-stack contributions to a healthcare appointment platform.",
       "footerLink": [
         {
           "name": "Play Store",
@@ -126,7 +128,9 @@ export const bigProjects = {
     },
     {
       "projectName": "JUPU Dating",
-      "projectDesc": "Contributed to backend functionality for the dating application.",
+      "points": ["Contributed to backend functionality for the dating application.","Supported development of an existing production application."],
+    "stack": "Backend development",
+    "projectDesc": "Contributed to backend functionality for the dating application.",
       "footerLink": [
         {
           "name": "Play Store",
@@ -158,7 +162,7 @@ export const achievementSection = {
     },
     {
       "title": "4th place",
-      "subtitle": "Smart India Hackathon",
+      "subtitle": "Smart India Hackathon — university-level selection",
       "footerLink": []
     },
     {
@@ -299,12 +303,14 @@ export const skillsSection = {
   ],
   "display": true
 };
-greeting.subTitle = emoji("A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / PostgreSQL / React Native and some other cool libraries and frameworks.");
+greeting.subTitle = emoji("A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / Express.js / PostgreSQL / React Native and some other cool libraries and frameworks.");
 skillsSection.skills = skillsSection.skills.map(s => emoji(s));
 export const isHireable = false;
 export const personalProjects = [
   {
     "projectName": "AntiU",
+    "points": ["Built campus profiles, social feeds and peer discovery workflows.","Implemented authentication and skill exchange using REST APIs and PostgreSQL."],
+    "stack": "React · Node.js · Express · PostgreSQL · Tailwind",
     "projectDesc": "Full-stack campus networking: profiles, social feeds, skill discovery, peer connections, authentication and skill exchange. React, Node.js, Express, PostgreSQL and Tailwind.",
     "footerLink": [
       {
@@ -319,6 +325,8 @@ export const personalProjects = [
   },
   {
     "projectName": "Real-Time Messenger",
+    "points": ["Implemented private and group chats with presence and read receipts.","Integrated real-time events, image sharing and Google/GitHub OAuth."],
+    "stack": "Next.js · TypeScript · Prisma · MongoDB · Pusher",
     "projectDesc": "Event-driven private and group chats, presence, images, read receipts and OAuth. Next.js, TypeScript, Prisma, MongoDB and Pusher.",
     "footerLink": [
       {
@@ -333,6 +341,8 @@ export const personalProjects = [
   },
   {
     "projectName": "Sable & Syn",
+    "points": ["Created an immersive 3D web experience with JavaScript.","Explored AI-assisted development and iterative prompt engineering."],
+    "stack": "JavaScript · Generative AI",
     "projectDesc": "AI-assisted immersive 3D web experience exploring JavaScript, generative AI and prompt engineering.",
     "footerLink": [
       {
@@ -365,12 +375,12 @@ export const certifications = [
   {
     "title": "Responsive Web Design",
     "subtitle": "freeCodeCamp · January 2026",
-    "footerLink": []
+    "footerLink": [{"name":"Credential","url":"https://freecodecamp.org/certification/riddhikapaliwal/responsive-web-design-v9"}]
   },
   {
     "title": "Python",
     "subtitle": "freeCodeCamp · January 2026",
-    "footerLink": []
+    "footerLink": [{"name":"Credential","url":"https://freecodecamp.org/certification/riddhikapaliwal/python-v9"}]
   },
 {
   "title": "Google Cloud — Foundations badge",
@@ -395,11 +405,11 @@ export const certifications = [
   {
     "title": "Product and Brand Management",
     "subtitle": "NPTEL · November 2025",
-    "footerLink": []
+    "footerLink": [{"name":"Credential","url":"https://1drv.ms/b/c/9b2a95b185550d82/IQAg2YNldI04T7OfpQY6ocxAAUsdiGoUn5fUujMpWTdzAI8"}]
   },
   {
     "title": "Business Development: From Start to Scale",
     "subtitle": "NPTEL · June 2025",
-    "footerLink": []
+    "footerLink": [{"name":"Credential","url":"https://1drv.ms/b/c/9b2a95b185550d82/IQAJz38HLCaxRIJ_paG4sbIiAZi7COMAzkpeKQiAyrUS5Gk"}]
   }
 ];

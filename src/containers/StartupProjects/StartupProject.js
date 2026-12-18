@@ -1,10 +1,11 @@
 import React, {useContext} from "react";
 import "./StartupProjects.scss";
+import "../PersonalSections.scss";
 import {bigProjects} from "../../portfolio";
 import {Fade} from "react-reveal";
 import StyleContext from "../../contexts/StyleContext";
 
-export default function StartupProject() {
+export default function StartupProject({section = bigProjects, sectionId = "projects"}) {
   function openUrlInNewTab(url) {
     if (!url) {
       return;
@@ -14,14 +15,14 @@ export default function StartupProject() {
   }
 
   const {isDark} = useContext(StyleContext);
-  if (!bigProjects.display) {
+  if (!section.display) {
     return null;
   }
   return (
     <Fade bottom duration={1000} distance="20px">
-      <div className="main" id="projects">
+      <div className="main" id={sectionId}>
         <div>
-          <h1 className="skills-heading">{bigProjects.title}</h1>
+          <h1 className="skills-heading">{section.title}</h1>
           <p
             className={
               isDark
@@ -29,11 +30,11 @@ export default function StartupProject() {
                 : "subTitle project-subtitle"
             }
           >
-            {bigProjects.subtitle}
+            {section.subtitle}
           </p>
 
           <div className="projects-container">
-            {bigProjects.projects.map((project, i) => {
+            {section.projects.map((project, i) => {
               return (
                 <div
                   key={i}
@@ -43,6 +44,7 @@ export default function StartupProject() {
                       : "project-card project-card-light"
                   }
                 >
+                  {project.loading && <div className="portfolio-spinner" role="status" aria-label="More projects coming soon" />}
                   {project.image ? (
                     <div className="project-image">
                       <img
@@ -58,13 +60,13 @@ export default function StartupProject() {
                     >
                       {project.projectName}
                     </h5>
-                    <p
+                    {project.points ? <><ul className="project-points">{project.points.map(point => <li key={point}>{point}</li>)}</ul><p className="project-stack">{project.stack}</p></> : <p
                       className={
                         isDark ? "dark-mode card-subtitle" : "card-subtitle"
                       }
                     >
                       {project.projectDesc}
-                    </p>
+                    </p>}
                     {project.footerLink ? (
                       <div className="project-card-footer">
                         {project.footerLink.map((link, i) => {

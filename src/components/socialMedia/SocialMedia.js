@@ -44,6 +44,7 @@ export default function socialMedia() {
         </a>
       ) : null}
 
+      {socialMediaLinks.leetcode && <a href={socialMediaLinks.leetcode} aria-label="LeetCode" className="icon-button github" target="_blank" rel="noopener noreferrer"><i className="fas fa-code"></i><span></span></a>}
       {socialMediaLinks.gitlab ? (
         <a
           href={socialMediaLinks.gitlab}

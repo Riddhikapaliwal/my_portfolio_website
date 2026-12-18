@@ -1,0 +1,5 @@
+.portfolio-about article {max-width: 900px; margin: 2rem 0 3rem;}
+.portfolio-about p {font-size: 1.1rem; line-height: 1.8;}
+.portfolio-spinner {width: 36px;height:36px;border:3px solid #bdb2d5;border-top-color:#55198b;border-radius:50%;margin:24px auto;animation:portfolio-spin 1s linear infinite;}
+@keyframes portfolio-spin {to {transform:rotate(360deg);}}
+@media (prefers-reduced-motion:reduce){.portfolio-spinner{animation:none;}}

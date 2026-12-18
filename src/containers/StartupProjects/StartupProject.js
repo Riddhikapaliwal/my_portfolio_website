@@ -1,10 +1,11 @@
 import React, {useContext} from "react";
 import "./StartupProjects.scss";
+import "../PersonalSections.scss";
 import {bigProjects} from "../../portfolio";
 import {Fade} from "react-reveal";
 import StyleContext from "../../contexts/StyleContext";
 
-export default function StartupProject() {
+export default function StartupProject({section = bigProjects, sectionId = "projects"}) {
   function openUrlInNewTab(url) {
     if (!url) {
       return;
@@ -14,14 +15,14 @@ export default function StartupProject() {
   }
 
   const {isDark} = useContext(StyleContext);
-  if (!bigProjects.display) {
+  if (!section.display) {
     return null;
   }
   return (
     <Fade bottom duration={1000} distance="20px">
-      <div className="main" id="projects">
+      <div className="main" id={sectionId}>
         <div>
-          <h1 className="skills-heading">{bigProjects.title}</h1>
+          <h1 className="skills-heading">{section.title}</h1>
           <p
             className={
               isDark
@@ -29,11 +30,11 @@ export default function StartupProject() {
                 : "subTitle project-subtitle"
             }
           >
-            {bigProjects.subtitle}
+            {section.subtitle}
           </p>
 
           <div className="projects-container">
-            {bigProjects.projects.map((project, i) => {
+            {section.projects.map((project, i) => {
               return (
                 <div
                   key={i}
@@ -43,6 +44,7 @@ export default function StartupProject() {
                       : "project-card project-card-light"
                   }
                 >
+                  {project.loading && <div className="portfolio-spinner" role="status" aria-label="More projects coming soon" />}
                   {project.image ? (
                     <div className="project-image">
                       <img

@@ -1,4 +1,5 @@
 import React, {useEffect, useState} from "react";
+import {About, Certifications, Articles} from "./PersonalSections";
 import Header from "../components/header/Header";
 import Greeting from "./greeting/Greeting";
 import Skills from "./skills/Skills";
@@ -52,6 +53,7 @@ const Main = () => {
           <>
             <Header />
             <Greeting />
+            <About />
             <Skills />
             <StackProgress />
             <Education />
@@ -59,6 +61,8 @@ const Main = () => {
             <Projects />
             <StartupProject />
             <Achievement />
+            <Certifications />
+            <Articles />
             <Blogs />
             <Talks />
             <Twitter />

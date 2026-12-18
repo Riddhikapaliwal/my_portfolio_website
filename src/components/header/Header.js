@@ -41,6 +41,7 @@ function Header() {
           <span className={isDark ? "navicon navicon-dark" : "navicon"}></span>
         </label>
         <ul className={isDark ? "dark-menu menu" : "menu"}>
+          <li><a href="#about">About Me</a></li>
           {viewSkills && (
             <li>
               <a href="#skills">Skills</a>
@@ -48,12 +49,12 @@ function Header() {
           )}
           {viewExperience && (
             <li>
-              <a href="#experience">Work Experiences</a>
+              <a href="#experience">Experience</a>
             </li>
           )}
           {viewOpenSource && (
             <li>
-              <a href="#opensource">Open Source</a>
+              <a href="#opensource">Projects</a>
             </li>
           )}
           {viewAchievement && (
@@ -61,9 +62,9 @@ function Header() {
               <a href="#achievements">Achievements</a>
             </li>
           )}
-          {viewBlog && (
+          {(viewBlog || !blogSection.blogs.length) && (
             <li>
-              <a href="#blogs">Blogs</a>
+              <a href="#blogs">Articles</a>
             </li>
           )}
           {viewTalks && (

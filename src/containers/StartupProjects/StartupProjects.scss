@@ -88,3 +88,11 @@
     text-align: center;
   }
 }
+
+.projects-container {grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;}
+.project-card {padding:1rem;justify-content:flex-start;}
+.project-card .card-title {font-size:18px;margin:6px 0 0;}
+.project-card .card-subtitle {font-size:14px;line-height:1.6;}
+.project-card .project-image {height:130px;}
+.project-card .card-image {width:130px;max-height:120px;object-fit:contain;}
+.project-card .portfolio-spinner {margin:12px auto;}

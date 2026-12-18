@@ -154,3 +154,14 @@
     font-size: 16px;
   }
 }
+
+.experience-banner,.experience-blurred_div {height:5.5rem;}
+.experience-div-company {height:5.5rem;}
+.experience-text-company {font-size:18px;white-space:normal;padding:.8rem;}
+.experience-text-details {padding:1rem 1.25rem;margin-top:0;}
+.experience-text-role {font-size:19px;padding-top:.25rem;}
+.experience-text-date {font-size:15px;padding-top:.5rem;}
+.experience-text-desc,.experience-text-details li {font-size:14px;line-height:1.6;}
+.experience-text-details ul {padding-left:1.2rem;margin-bottom:0;}
+.experience-roundedimg {width:4rem;height:4rem;top:3.5rem;}
+.experience-banner:has(.experience-roundedimg) + .experience-text-details {margin-top:2rem;}

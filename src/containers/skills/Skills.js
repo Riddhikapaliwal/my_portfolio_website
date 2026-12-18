@@ -44,7 +44,11 @@ export default function Skills() {
               {skillsSection.subTitle}
             </p>
             <SoftwareSkill />
-            <div>
+          </div>
+        </Fade>
+      </div>
+      <Fade bottom duration={800}>
+            <div className="skills-points-grid">
               {skillsSection.skills.map((skills, i) => {
                 return (
                   <p
@@ -60,9 +64,7 @@ export default function Skills() {
                 );
               })}
             </div>
-          </div>
-        </Fade>
-      </div>
+      </Fade>
     </div>
   );
 }

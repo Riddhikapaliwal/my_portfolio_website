@@ -12,6 +12,7 @@ export const socialMediaLinks = {
   "github": "https://github.com/Riddhikapaliwal",
   "linkedin": "https://www.linkedin.com/in/riddhika-paliwal/",
   "gmail": "paliwalriddhika24@gmail.com",
+  "twitter": "https://x.com/dev404Riddhika",
   "leetcode": "https://leetcode.com/u/riddhikapaliwal/",
   "display": true
 };

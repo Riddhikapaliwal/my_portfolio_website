@@ -29,3 +29,8 @@
 .software-skill-inline > i:hover ~ p {
   color: $skillsColor;
 }
+
+.dev-icons {display:flex;flex-wrap:wrap;justify-content:center;gap:22px 18px;margin:28px 0 12px;font-size:2.5rem;}
+.software-skill-inline {margin:0;flex:0 0 76px;text-align:center;}
+.software-skill-inline > p {font-size:12px;line-height:1.4;margin:8px 0 0;}
+@media(max-width:600px){.dev-icons{gap:18px 10px;font-size:2rem;}.software-skill-inline{flex-basis:64px;}}

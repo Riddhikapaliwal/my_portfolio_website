@@ -72,3 +72,13 @@
 .skills-points-grid {gap:22px 40px;margin:24px auto 0;}
 .skills-points-grid .skills-text {line-height:1.8;padding:8px 0;}
 @media(max-width:600px){.skills-points-grid{gap:12px;}}
+
+/* Keep the skills narrative together beside the original illustration. */
+#skills .skills-main-div {align-items:flex-start;gap:36px;overflow:visible;}
+#skills .skills-main-div > * {min-width:0;margin-bottom:0;}
+#skills .skills-image-div {flex:0 1 40%;align-self:center;}
+#skills .skills-text-div {flex:1;margin-left:0;}
+#skills .skills-heading {margin-bottom:16px;}
+#skills .skills-points-grid {display:grid;grid-template-columns:1fr;margin-bottom:0;}
+#skills .skills-points-grid .skills-text {padding:0;line-height:1.6;}
+@media(max-width:768px){#skills .skills-main-div{gap:20px;}#skills .skills-text-div{margin:0;}#skills .skills-image-div{width:100%;max-width:320px;}}

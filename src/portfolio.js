@@ -60,7 +60,7 @@ export const workExperiences = {
   "experience": [
     {
       "company": "MediSetu — Appoint My Doctors",
-      "companylogo": asset("medisetu.webp"),
+      "companylogo": asset("medisetu.png"),
       "role": "Full Stack Web & App Developer",
       "date": "November 2026 – Present",
       "desc": "Healthcare technology · Jaipur",
@@ -71,7 +71,7 @@ export const workExperiences = {
     },
     {
       "company": "MediSetu — Appoint My Doctors",
-      "companylogo": asset("medisetu.webp"),
+      "companylogo": asset("medisetu.png"),
       "role": "Backend Developer Intern",
       "date": "February – June 2026",
       "desc": "Modular backend architecture for an ABHA-ready healthcare platform.",

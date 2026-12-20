@@ -22,12 +22,15 @@
 #experience .experience-container {margin-top:0;padding-top:0;padding-bottom:0;}
 .skills-heading,.achievement-heading,.experience-heading,.education-heading {margin-top:0;margin-bottom:32px;}
 .project-subtitle {margin:0 0 28px;line-height:1.65;}
-#skills .skills-points-grid {gap:28px 48px;margin-top:36px;}
-#skills .skills-text-subtitle {margin-bottom:32px;}
-#skills .dev-icons {line-height:2;}
+#skills .skills-points-grid {gap:10px;margin-top:16px;}
+#skills .skills-text-subtitle {margin-bottom:16px;}
+#skills .dev-icons {line-height:1.15;}
 /* Prevent any remaining legacy reveal effects from hiding or moving content. */
 .react-reveal {animation:none !important;opacity:1 !important;transform:none !important;visibility:visible !important;}
 @media(max-width:768px){
   #greeting,#about,#skills,#education,#experience,#opensource,#projects,#achievements,#certifications,#blogs,#contact {padding-top:36px;padding-bottom:36px;}
-  #skills .skills-points-grid {gap:16px;}
+  #skills .skills-points-grid {gap:8px;}
 }
+
+#about {padding-bottom:32px;}
+#skills {padding-top:32px;}

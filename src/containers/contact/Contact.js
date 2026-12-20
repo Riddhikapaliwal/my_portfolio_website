@@ -47,6 +47,11 @@ export default function Contact() {
               <br />
               <br />
               <SocialMedia />
+              <div className="contact-voice">
+                <h2>A voice behind the code.</h2>
+                <p>A little note from me, in my own voice.</p>
+                <audio controls preload="none" aria-label="A personal voice note from Riddhika" src={asset("voice-note.m4a")} />
+              </div>
             </div>
           </div>
           <div className="contact-image-div">

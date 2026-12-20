@@ -19,7 +19,7 @@
 @keyframes story-in {from{opacity:0;transform:translateY(-5px);}to{opacity:1;transform:translateY(0);}}
 .cert-group {margin:20px 0 28px;}
 .cert-group h3 {font-size:17px;font-weight:600;}
-.portfolio-x.icon-button {background:#111;}
+.portfolio-x.icon-button {background:transparent;}
 .portfolio-x-mark {font-style:normal;color:white;}
 @media(max-width:700px){.story-grid{grid-template-columns:1fr;}.portfolio-about .story-card{padding:20px;}}
 @media(prefers-reduced-motion:reduce){.story-extra{animation:none;}.story-card{transition:none;}}

@@ -180,3 +180,11 @@
 .experience-text-date {font-size:15px;font-weight:400;opacity:.8;padding-top:10px;}
 .experience-text-desc {margin:18px 0;}
 .experience-text-details li + li {margin-top:9px;}
+
+
+.experience-card,.experience-card-dark {min-height:460px;box-sizing:border-box;}
+.experience-banner {padding:32px 24px 0;gap:20px;}
+.experience-text-details {padding:28px 30px 36px;}
+.experience-text-desc {margin:24px 0;}
+.experience-text-details li + li {margin-top:14px;}
+@media(max-width:700px){.experience-card,.experience-card-dark{min-height:0;}.experience-text-details{padding:24px;}}

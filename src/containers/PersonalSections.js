@@ -10,7 +10,7 @@ function StoryCard({title, paragraphs, index, label}) {
   const [expanded, setExpanded] = useState(false);
   return <article className="story-card">
     <div className="story-meta"><span>{label}</span><span>0{index + 1}</span></div>
-    <img className="story-photo" src={asset(index === 0 ? "about-developer.webp" : "about-personal.webp")} alt={index === 0 ? "Riddhika working on her laptop" : "Riddhika smiling"} loading="lazy"/><div className="story-copy"><h2>{title}</h2><p>{paragraphs[0]}</p>
+    <img className={"story-photo story-caricature " + (index === 0 ? "developer-caricature" : "personal-caricature")} src={asset(index === 0 ? "developer-caricature.png" : "personal-caricature.png")} alt={index === 0 ? "Illustration of Riddhika coding" : "Playful illustration of Riddhika"} loading="lazy"/><div className="story-copy"><h2>{title}</h2><p>{paragraphs[0]}</p>
     {expanded && <div id={"story-" + index} className="story-extra">{paragraphs.slice(1).map(p => <p key={p}>{p}</p>)}</div>}
     <button type="button" className="story-toggle" aria-expanded={expanded} aria-controls={expanded ? "story-" + index : undefined} onClick={() => setExpanded(v => !v)}>{expanded ? "View less" : "View more"} <span aria-hidden="true">{expanded ? "↑" : "↗"}</span></button>
     </div>

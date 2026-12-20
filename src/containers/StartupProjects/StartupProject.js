@@ -2,7 +2,6 @@ import React, {useContext} from "react";
 import "./StartupProjects.scss";
 import "../PersonalSections.scss";
 import {bigProjects} from "../../portfolio";
-import {Fade} from "react-reveal";
 import StyleContext from "../../contexts/StyleContext";
 
 export default function StartupProject({section = bigProjects, sectionId = "projects"}) {
@@ -19,7 +18,7 @@ export default function StartupProject({section = bigProjects, sectionId = "proj
     return null;
   }
   return (
-    <Fade bottom duration={1000} distance="20px">
+    <>
       <div className="main" id={sectionId}>
         <div>
           <h1 className="skills-heading">{section.title}</h1>
@@ -91,6 +90,6 @@ export default function StartupProject({section = bigProjects, sectionId = "proj
           </div>
         </div>
       </div>
-    </Fade>
+    </>
   );
 }

@@ -34,3 +34,8 @@
 .software-skill-inline {margin:0;flex:0 0 76px;text-align:center;}
 .software-skill-inline > p {font-size:12px;line-height:1.4;margin:8px 0 0;}
 @media(max-width:600px){.dev-icons{gap:18px 10px;font-size:2rem;}.software-skill-inline{flex-basis:64px;}}
+
+#skills .dev-icons {gap:12px 10px;margin:12px 0 16px;font-size:2rem;justify-content:flex-start;}
+#skills .software-skill-inline {flex:0 0 68px;}
+#skills .software-skill-inline > p {margin:5px 0 0;font-size:11px;}
+@media(max-width:768px){#skills .dev-icons{justify-content:center;}}

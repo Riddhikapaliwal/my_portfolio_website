@@ -116,9 +116,8 @@ export const bigProjects = {
   "projects": [
     {
       "projectName": "AppointMyDoctor",
-      "points": ["Contributed REST APIs for appointments, doctor availability and notifications.","Worked on mobile redesign, feature development and API integration."],
-    "stack": "React Native · Node.js · PostgreSQL",
-    "projectDesc": "Backend and full-stack contributions to a healthcare appointment platform.",
+      "stack": "React Native · Node.js · PostgreSQL",
+    "projectDesc": "Healthcare appointment platform. REST APIs, mobile redesign and feature integration.",
       "footerLink": [
         {
           "name": "Play Store",
@@ -128,9 +127,8 @@ export const bigProjects = {
     },
     {
       "projectName": "JUPU Dating",
-      "points": ["Contributed to backend functionality for the dating application.","Supported development of an existing production application."],
-    "stack": "Backend development",
-    "projectDesc": "Contributed to backend functionality for the dating application.",
+      "stack": "Backend development",
+    "projectDesc": "Backend contributions to a university dating application serving 250+ users.",
       "footerLink": [
         {
           "name": "Play Store",
@@ -309,9 +307,8 @@ export const isHireable = false;
 export const personalProjects = [
   {
     "projectName": "AntiU",
-    "points": ["Built campus profiles, social feeds and peer discovery workflows.","Implemented authentication and skill exchange using REST APIs and PostgreSQL."],
     "stack": "React · Node.js · Express · PostgreSQL · Tailwind",
-    "projectDesc": "Full-stack campus networking: profiles, social feeds, skill discovery, peer connections, authentication and skill exchange. React, Node.js, Express, PostgreSQL and Tailwind.",
+    "projectDesc": "Campus networking platform for discovering peers, sharing posts and exchanging skills.",
     "footerLink": [
       {
         "name": "GitHub",
@@ -325,9 +322,8 @@ export const personalProjects = [
   },
   {
     "projectName": "Real-Time Messenger",
-    "points": ["Implemented private and group chats with presence and read receipts.","Integrated real-time events, image sharing and Google/GitHub OAuth."],
     "stack": "Next.js · TypeScript · Prisma · MongoDB · Pusher",
-    "projectDesc": "Event-driven private and group chats, presence, images, read receipts and OAuth. Next.js, TypeScript, Prisma, MongoDB and Pusher.",
+    "projectDesc": "Real-time private and group messaging with presence, read receipts and OAuth.",
     "footerLink": [
       {
         "name": "GitHub",
@@ -341,9 +337,8 @@ export const personalProjects = [
   },
   {
     "projectName": "Sable & Syn",
-    "points": ["Created an immersive 3D web experience with JavaScript.","Explored AI-assisted development and iterative prompt engineering."],
     "stack": "JavaScript · Generative AI",
-    "projectDesc": "AI-assisted immersive 3D web experience exploring JavaScript, generative AI and prompt engineering.",
+    "projectDesc": "Interactive 3D fashion showroom built through AI-assisted development.",
     "footerLink": [
       {
         "name": "GitHub",

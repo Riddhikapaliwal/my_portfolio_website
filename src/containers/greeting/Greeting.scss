@@ -125,3 +125,78 @@
     width: auto;
   }
 }
+
+@media (max-width: 768px) {
+  #greeting.greet-main {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 24px 20px 20px;
+    margin: 0 auto;
+  }
+  #greeting .greeting-main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+  }
+  #greeting .greeting-main > * {
+    flex: none;
+    min-width: 0;
+    width: 100%;
+    margin: 0;
+  }
+  #greeting .greeting-text {
+    font-size: clamp(25px, 7vw, 36px);
+    line-height: 1.25;
+    margin: 0 0 16px;
+    overflow-wrap: break-word;
+  }
+  #greeting .greeting-text-p {
+    font-size: 16px;
+    line-height: 1.65;
+    margin: 0;
+  }
+  #greeting .greeting-text-p.subTitle {
+    color: #555b66 !important;
+  }
+  #greeting .empty-div {
+    margin-bottom: 20px;
+  }
+  #greeting .social-media-div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  #greeting .button-greeting-div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 24px;
+  }
+  #greeting .button-greeting-div .main-button {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 12px 14px;
+    font-size: 13px;
+    white-space: normal;
+  }
+  #greeting .button-greeting-div > * {
+    flex: 1 1 135px;
+    min-width: 0;
+    max-width: 260px;
+  }
+  #greeting .greeting-image-div {
+    height: auto;
+    max-width: 340px;
+    align-self: center;
+  }
+  #greeting .greeting-image-div svg,
+  #greeting .greeting-image-div img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+}

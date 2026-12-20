@@ -155,48 +155,182 @@
   }
 }
 
-.experience-banner,.experience-blurred_div {height:5.5rem;}
-.experience-div-company {height:5.5rem;}
-.experience-text-company {font-size:18px;white-space:normal;padding:.8rem;}
-.experience-text-details {padding:1rem 1.25rem;margin-top:0;}
-.experience-text-role {font-size:19px;padding-top:.25rem;}
-.experience-text-date {font-size:15px;padding-top:.5rem;}
-.experience-text-desc,.experience-text-details li {font-size:14px;line-height:1.6;}
-.experience-text-details ul {padding-left:1.2rem;margin-bottom:0;}
-.experience-roundedimg {width:4rem;height:4rem;top:3.5rem;}
-.experience-banner:has(.experience-roundedimg) + .experience-text-details {margin-top:2rem;}
+.experience-banner,
+.experience-blurred_div {
+  height: 5.5rem;
+}
+.experience-div-company {
+  height: 5.5rem;
+}
+.experience-text-company {
+  font-size: 18px;
+  white-space: normal;
+  padding: 0.8rem;
+}
+.experience-text-details {
+  padding: 1rem 1.25rem;
+  margin-top: 0;
+}
+.experience-text-role {
+  font-size: 19px;
+  padding-top: 0.25rem;
+}
+.experience-text-date {
+  font-size: 15px;
+  padding-top: 0.5rem;
+}
+.experience-text-desc,
+.experience-text-details li {
+  font-size: 14px;
+  line-height: 1.6;
+}
+.experience-text-details ul {
+  padding-left: 1.2rem;
+  margin-bottom: 0;
+}
+.experience-roundedimg {
+  width: 4rem;
+  height: 4rem;
+  top: 3.5rem;
+}
+.experience-banner:has(.experience-roundedimg) + .experience-text-details {
+  margin-top: 2rem;
+}
 
-.experience-roundedimg {object-fit:contain;background:white;box-sizing:border-box;padding:8px;}
+.experience-roundedimg {
+  object-fit: contain;
+  background: white;
+  box-sizing: border-box;
+  padding: 8px;
+}
 
 /* Neutral company header, consistent with both themes. */
-.experience-banner {background:transparent;height:auto;display:flex;flex-direction:column;align-items:center;gap:14px;padding:24px 16px 0;}
-.experience-div-company {position:static;height:auto;}
-.experience-text-company {color:$textColor;font-size:20px;padding:0;font-weight:600;}
-.experience-card-dark .experience-text-company {color:$textColorDark;}
-.experience-roundedimg {position:static;width:100px;height:64px;border-radius:10px;padding:5px;box-shadow:none;}
-.experience-banner:has(.experience-roundedimg) + .experience-text-details {margin-top:0;}
-.experience-text-details {padding:22px 24px 26px;}
-.experience-text-role {font-size:22px;line-height:1.35;}
-.experience-text-date {font-size:15px;font-weight:400;opacity:.8;padding-top:10px;}
-.experience-text-desc {margin:18px 0;}
-.experience-text-details li + li {margin-top:9px;}
+.experience-banner {
+  background: transparent;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 24px 16px 0;
+}
+.experience-div-company {
+  position: static;
+  height: auto;
+}
+.experience-text-company {
+  color: $textColor;
+  font-size: 20px;
+  padding: 0;
+  font-weight: 600;
+}
+.experience-card-dark .experience-text-company {
+  color: $textColorDark;
+}
+.experience-roundedimg {
+  position: static;
+  width: 100px;
+  height: 64px;
+  border-radius: 10px;
+  padding: 5px;
+  box-shadow: none;
+}
+.experience-banner:has(.experience-roundedimg) + .experience-text-details {
+  margin-top: 0;
+}
+.experience-text-details {
+  padding: 22px 24px 26px;
+}
+.experience-text-role {
+  font-size: 22px;
+  line-height: 1.35;
+}
+.experience-text-date {
+  font-size: 15px;
+  font-weight: 400;
+  opacity: 0.8;
+  padding-top: 10px;
+}
+.experience-text-desc {
+  margin: 18px 0;
+}
+.experience-text-details li + li {
+  margin-top: 9px;
+}
 
-
-.experience-card,.experience-card-dark {min-height:460px;box-sizing:border-box;}
-.experience-banner {padding:32px 24px 0;gap:20px;}
-.experience-text-details {padding:28px 30px 36px;}
-.experience-text-desc {margin:24px 0;}
-.experience-text-details li + li {margin-top:14px;}
-@media(max-width:700px){.experience-card,.experience-card-dark{min-height:0;}.experience-text-details{padding:24px;}}
+.experience-card,
+.experience-card-dark {
+  min-height: 460px;
+  box-sizing: border-box;
+}
+.experience-banner {
+  padding: 32px 24px 0;
+  gap: 20px;
+}
+.experience-text-details {
+  padding: 28px 30px 36px;
+}
+.experience-text-desc {
+  margin: 24px 0;
+}
+.experience-text-details li + li {
+  margin-top: 14px;
+}
+@media (max-width: 700px) {
+  .experience-card,
+  .experience-card-dark {
+    min-height: 0;
+  }
+  .experience-text-details {
+    padding: 24px;
+  }
+}
 
 /* Original company wordmark, circular badge and softly raised header. */
-.experience-card,.experience-card-dark {min-height:540px;}
-.experience-banner {background:rgba(85,25,139,.065);padding:28px 24px 0;gap:18px;margin-bottom:44px;}
-.experience-card-dark .experience-banner {background:rgba(185,155,225,.09);}
-.experience-roundedimg {width:90px;height:90px;border-radius:50%;padding:9px;object-fit:contain;background:#fff;margin-bottom:-45px;flex-shrink:0;}
-.experience-text-details {padding:24px 30px 38px;}
-.experience-text-role {padding-top:0;}
-.experience-text-date {padding-top:14px;}
-.experience-text-desc {margin:26px 0;}
-.experience-text-details li + li {margin-top:16px;}
-@media(max-width:700px){.experience-card,.experience-card-dark{min-height:0;}.experience-text-details{padding:24px 22px 32px;}}
+.experience-card,
+.experience-card-dark {
+  min-height: 540px;
+}
+.experience-banner {
+  background: rgba(85, 25, 139, 0.065);
+  padding: 28px 24px 0;
+  gap: 18px;
+  margin-bottom: 44px;
+}
+.experience-card-dark .experience-banner {
+  background: rgba(185, 155, 225, 0.09);
+}
+.experience-roundedimg {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  padding: 9px;
+  object-fit: contain;
+  background: #fff;
+  margin-bottom: -45px;
+  flex-shrink: 0;
+}
+.experience-text-details {
+  padding: 24px 30px 38px;
+}
+.experience-text-role {
+  padding-top: 0;
+}
+.experience-text-date {
+  padding-top: 14px;
+}
+.experience-text-desc {
+  margin: 26px 0;
+}
+.experience-text-details li + li {
+  margin-top: 16px;
+}
+@media (max-width: 700px) {
+  .experience-card,
+  .experience-card-dark {
+    min-height: 0;
+  }
+  .experience-text-details {
+    padding: 24px 22px 32px;
+  }
+}

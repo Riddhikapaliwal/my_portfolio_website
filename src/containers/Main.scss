@@ -7,30 +7,99 @@
 }
 
 /* Consistent section rhythm without changing the original layout. */
-#about,#skills,#education,#experience,#projects,#achievements,#certifications,#blogs {margin-top:clamp(64px,7vw,112px);margin-bottom:clamp(48px,5vw,80px);scroll-margin-top:100px;}
-.skills-heading,.achievement-heading,.experience-heading,.project-title {line-height:1.2;}
-
+#about,
+#skills,
+#education,
+#experience,
+#projects,
+#achievements,
+#certifications,
+#blogs {
+  margin-top: clamp(64px, 7vw, 112px);
+  margin-bottom: clamp(48px, 5vw, 80px);
+  scroll-margin-top: 100px;
+}
+.skills-heading,
+.achievement-heading,
+.experience-heading,
+.project-title {
+  line-height: 1.2;
+}
 
 /* One consistent vertical rhythm, including personal projects and contact. */
-#greeting,#about,#skills,#education,#experience,#opensource,#projects,#achievements,#certifications,#blogs,#contact {
+#greeting,
+#about,
+#skills,
+#education,
+#experience,
+#opensource,
+#projects,
+#achievements,
+#certifications,
+#blogs,
+#contact {
   margin-top: 0;
   margin-bottom: 0;
   padding-top: clamp(44px, 5vw, 80px);
   padding-bottom: clamp(44px, 5vw, 80px);
   scroll-margin-top: 24px;
 }
-#experience .experience-container {margin-top:0;padding-top:0;padding-bottom:0;}
-.skills-heading,.achievement-heading,.experience-heading,.education-heading {margin-top:0;margin-bottom:32px;}
-.project-subtitle {margin:0 0 28px;line-height:1.65;}
-#skills .skills-points-grid {gap:10px;margin-top:16px;}
-#skills .skills-text-subtitle {margin-bottom:16px;}
-#skills .dev-icons {line-height:1.15;}
+#experience .experience-container {
+  margin-top: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.skills-heading,
+.achievement-heading,
+.experience-heading,
+.education-heading {
+  margin-top: 0;
+  margin-bottom: 32px;
+}
+.project-subtitle {
+  margin: 0 0 28px;
+  line-height: 1.65;
+}
+#skills .skills-points-grid {
+  gap: 10px;
+  margin-top: 16px;
+}
+#skills .skills-text-subtitle {
+  margin-bottom: 16px;
+}
+#skills .dev-icons {
+  line-height: 1.15;
+}
 /* Prevent any remaining legacy reveal effects from hiding or moving content. */
-.react-reveal {animation:none !important;opacity:1 !important;transform:none !important;visibility:visible !important;}
-@media(max-width:768px){
-  #greeting,#about,#skills,#education,#experience,#opensource,#projects,#achievements,#certifications,#blogs,#contact {padding-top:36px;padding-bottom:36px;}
-  #skills .skills-points-grid {gap:8px;}
+.react-reveal {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+}
+@media (max-width: 768px) {
+  #greeting,
+  #about,
+  #skills,
+  #education,
+  #experience,
+  #opensource,
+  #projects,
+  #achievements,
+  #certifications,
+  #blogs,
+  #contact {
+    padding-top: 36px;
+    padding-bottom: 36px;
+  }
+  #skills .skills-points-grid {
+    gap: 8px;
+  }
 }
 
-#about {padding-bottom:32px;}
-#skills {padding-top:32px;}
+#about {
+  padding-bottom: 32px;
+}
+#skills {
+  padding-top: 32px;
+}

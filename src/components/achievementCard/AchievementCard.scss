@@ -76,11 +76,32 @@ span.certificate-tag:hover {
   background: $buttonHover;
 }
 
-.achievement-cards-div {grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;}
-.certificate-card {padding:1rem;}
-.certificate-card .card-title {font-size:17px;line-height:1.4;margin:5px 0 0;}
-.certificate-card .card-subtitle {font-size:14px;line-height:1.5;}
-.certificate-card .certificate-image-div {height:120px;}
-.certificate-card .card-image {width:120px;max-height:110px;object-fit:contain;}
+.achievement-cards-div {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 14px;
+}
+.certificate-card {
+  padding: 1rem;
+}
+.certificate-card .card-title {
+  font-size: 17px;
+  line-height: 1.4;
+  margin: 5px 0 0;
+}
+.certificate-card .card-subtitle {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.certificate-card .certificate-image-div {
+  height: 120px;
+}
+.certificate-card .card-image {
+  width: 120px;
+  max-height: 110px;
+  object-fit: contain;
+}
 
-.certificate-card {min-height:145px;box-sizing:border-box;}
+.certificate-card {
+  min-height: 145px;
+  box-sizing: border-box;
+}

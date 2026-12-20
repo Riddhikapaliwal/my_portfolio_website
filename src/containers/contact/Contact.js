@@ -50,12 +50,22 @@ export default function Contact() {
               <div className="contact-voice">
                 <h2>A voice behind the code.</h2>
                 <p>A little note from me, in my own voice.</p>
-                <audio controls preload="none" aria-label="A personal voice note from Riddhika" src={asset("voice-note.m4a")} />
+                <audio
+                  controls
+                  preload="none"
+                  aria-label="A personal voice note from Riddhika"
+                  src={asset("voice-note.m4a")}
+                />
               </div>
             </div>
           </div>
           <div className="contact-image-div">
-            <img className="contact-caricature" src={asset("contact-caricature.png")} alt="Illustrated portrait of Riddhika" loading="lazy" />
+            <img
+              className="contact-caricature"
+              src={asset("contact-caricature.png")}
+              alt="Illustrated portrait of Riddhika"
+              loading="lazy"
+            />
           </div>
         </div>
       </div>

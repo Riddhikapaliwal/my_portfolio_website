@@ -22,12 +22,14 @@ export default function ExperienceCard({cardInfo, isDark}) {
           <h5 className="experience-text-company">{cardInfo.company}</h5>
         </div>
 
-        {cardInfo.companylogo && <img
-          crossOrigin={"anonymous"}
-          className="experience-roundedimg"
-          src={cardInfo.companylogo}
-          alt={cardInfo.company}
-        />}
+        {cardInfo.companylogo && (
+          <img
+            crossOrigin={"anonymous"}
+            className="experience-roundedimg"
+            src={cardInfo.companylogo}
+            alt={cardInfo.company}
+          />
+        )}
       </div>
       <div className="experience-text-details">
         <h5

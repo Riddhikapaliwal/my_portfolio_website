@@ -41,7 +41,9 @@ function Header() {
           <span className={isDark ? "navicon navicon-dark" : "navicon"}></span>
         </label>
         <ul className={isDark ? "dark-menu menu" : "menu"}>
-          <li><a href="#about">About Me</a></li>
+          <li>
+            <a href="#about">About Me</a>
+          </li>
           {viewSkills && (
             <li>
               <a href="#skills">Skills</a>

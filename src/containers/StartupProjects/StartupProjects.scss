@@ -116,3 +116,14 @@
 #projects .card-image {width:96px;height:96px;object-fit:contain;}
 @media(max-width:1050px){.projects-container{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:650px){.projects-container{grid-template-columns:1fr;}.project-card{min-height:0;}.project-card:has(.portfolio-spinner){min-height:220px;}}
+
+
+/* Taller, balanced cards with breathing room. */
+#opensource .project-card,#projects .project-card {min-height:440px;padding:32px 26px;gap:22px;}
+#projects .project-image {height:128px;}
+#projects .card-image {width:104px;height:104px;border-radius:12px;}
+#projects .project-card .card-title,#opensource .project-card .card-title {margin:0;line-height:1.35;}
+#projects .project-card .card-subtitle {margin:22px 0;line-height:1.8;}
+#projects .project-card-footer,#opensource .project-card-footer {padding-top:24px;}
+.project-card-dark,.project-card-dark:hover {box-shadow:0 8px 22px rgba(0,0,0,.16);}
+@media(max-width:650px){#opensource .project-card,#projects .project-card {min-height:340px;padding:26px 22px;} }

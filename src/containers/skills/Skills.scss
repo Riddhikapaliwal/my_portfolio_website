@@ -66,3 +66,9 @@
 .skills-points-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;max-width:1100px;margin:0 auto 24px;}
 .skills-points-grid .skills-text {margin:0;padding:12px 0;line-height:1.65;font-size:16px;}
 @media(max-width:600px){.skills-points-grid{grid-template-columns:1fr;gap:4px;}}
+
+.skills-main-div {align-items:center;}
+.skills-text-subtitle {line-height:1.65;margin-bottom:24px;}
+.skills-points-grid {gap:22px 40px;margin:24px auto 0;}
+.skills-points-grid .skills-text {line-height:1.8;padding:8px 0;}
+@media(max-width:600px){.skills-points-grid{gap:12px;}}

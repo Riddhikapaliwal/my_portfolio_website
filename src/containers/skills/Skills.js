@@ -43,10 +43,6 @@ export default function Skills() {
               {skillsSection.subTitle}
             </p>
             <SoftwareSkill />
-          </div>
-        </>
-      </div>
-      <>
             <div className="skills-points-grid">
               {skillsSection.skills.map((skills, i) => {
                 return (
@@ -63,7 +59,9 @@ export default function Skills() {
                 );
               })}
             </div>
-      </>
+          </div>
+        </>
+      </div>
     </div>
   );
 }

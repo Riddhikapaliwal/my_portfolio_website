@@ -167,3 +167,16 @@
 .experience-banner:has(.experience-roundedimg) + .experience-text-details {margin-top:2rem;}
 
 .experience-roundedimg {object-fit:contain;background:white;box-sizing:border-box;padding:8px;}
+
+/* Neutral company header, consistent with both themes. */
+.experience-banner {background:transparent;height:auto;display:flex;flex-direction:column;align-items:center;gap:14px;padding:24px 16px 0;}
+.experience-div-company {position:static;height:auto;}
+.experience-text-company {color:$textColor;font-size:20px;padding:0;font-weight:600;}
+.experience-card-dark .experience-text-company {color:$textColorDark;}
+.experience-roundedimg {position:static;width:100px;height:64px;border-radius:10px;padding:5px;box-shadow:none;}
+.experience-banner:has(.experience-roundedimg) + .experience-text-details {margin-top:0;}
+.experience-text-details {padding:22px 24px 26px;}
+.experience-text-role {font-size:22px;line-height:1.35;}
+.experience-text-date {font-size:15px;font-weight:400;opacity:.8;padding-top:10px;}
+.experience-text-desc {margin:18px 0;}
+.experience-text-details li + li {margin-top:9px;}

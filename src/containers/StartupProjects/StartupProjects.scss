@@ -104,3 +104,15 @@
 .project-card .portfolio-spinner { margin: auto auto 16px; }
 .project-card:has(.portfolio-spinner) .project-detail { flex: 0; margin-bottom: auto; }
 @media (max-width: 768px) { .projects-container { grid-template-columns: 1fr; } }
+
+/* Consistent screenshot frames; app logos remain compact. */
+.projects-container {grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;}
+.project-card {min-height:360px;padding:22px;}
+.project-card .project-image {aspect-ratio:16/9;border-radius:6px;flex-shrink:0;}
+.project-card .card-image {object-fit:contain;}
+.project-card .card-subtitle {margin:16px 0;}
+#projects .project-card {min-height:300px;}
+#projects .project-image {aspect-ratio:auto;height:100px;}
+#projects .card-image {width:96px;height:96px;object-fit:contain;}
+@media(max-width:1050px){.projects-container{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:650px){.projects-container{grid-template-columns:1fr;}.project-card{min-height:0;}.project-card:has(.portfolio-spinner){min-height:220px;}}

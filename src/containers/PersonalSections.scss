@@ -68,3 +68,14 @@
 @keyframes caricature-sway {0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
 @media(max-width:700px){.story-photo.story-caricature{max-width:190px;animation:none;}}
 @media(prefers-reduced-motion:reduce){.story-photo.story-caricature{animation:none;}}
+
+.story-avatar{position:relative;width:100%;max-width:240px;justify-self:center;line-height:0;}
+.avatar-hanging{margin-top:35px;transform-origin:50% -35px;animation:avatar-hang 6s ease-in-out infinite;}
+.avatar-hanging::before,.avatar-hanging::after{content:"";position:absolute;top:-35px;height:38px;width:1px;background:#a88bc8;z-index:1;}
+.avatar-hanging::before{left:23%;transform:rotate(-8deg);transform-origin:bottom;}.avatar-hanging::after{right:23%;transform:rotate(8deg);transform-origin:bottom;}
+.story-avatar .story-caricature{display:block;animation:none;}
+.avatar-playful{transform:rotate(5deg);transition:transform .35s ease;}.avatar-playful:hover{transform:rotate(-3deg) translateY(-5px);}
+.story-card:nth-child(2) .story-avatar{grid-column:2;grid-row:1;}
+@keyframes avatar-hang{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@media(max-width:700px){.story-card:nth-child(2) .story-avatar{grid-column:auto;grid-row:auto;}.story-avatar{max-width:190px;}.avatar-hanging{animation:none;}}
+@media(prefers-reduced-motion:reduce){.avatar-hanging{animation:none;}.avatar-playful{transition:none;}}

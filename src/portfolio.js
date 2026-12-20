@@ -1,11 +1,12 @@
 import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation";
+export const asset = name => (process.env.PUBLIC_URL || "") + "/portfolio-assets/public/portfolio-assets/" + name;
 export const splashScreen = {enabled:true, animation:splashAnimation,duration:2000};
 export const illustration = {animated:true};
 export const greeting = {
   "username": "Riddhika Paliwal",
   "title": "Hey, I'm Riddhika.",
-  "resumeLink": "",
+  "resumeLink": asset("resume.pdf"),
   "displayGreeting": true
 };
 export const socialMediaLinks = {
@@ -21,24 +22,28 @@ export const educationInfo = {
   "schools": [
     {
       "schoolName": "JECRC University, Jaipur",
+      "logo": asset("jecrc.webp"),
       "subHeader": "B.Tech Computer Science and Engineering",
       "duration": "2023–2027",
       "desc": "CGPA: 9.53/10"
     },
     {
       "schoolName": "ALLEN Career Institute, Kota",
+      "logo": asset("allen.webp"),
       "subHeader": "JEE Preparation",
       "duration": "2022–2023",
       "desc": ""
     },
     {
       "schoolName": "Alok International School",
+      "logo": asset("alok.webp"),
       "subHeader": "CBSE Senior Secondary",
       "duration": "2023",
       "desc": ""
     },
     {
       "schoolName": "Birla Shiksha Kendra",
+      "logo": asset("birla.webp"),
       "subHeader": "CBSE Secondary",
       "duration": "2021",
       "desc": ""
@@ -55,6 +60,7 @@ export const workExperiences = {
   "experience": [
     {
       "company": "MediSetu — Appoint My Doctors",
+      "companylogo": asset("medisetu.webp"),
       "role": "Full Stack Web & App Developer",
       "date": "November 2026 – Present",
       "desc": "Healthcare technology · Jaipur",
@@ -65,6 +71,7 @@ export const workExperiences = {
     },
     {
       "company": "MediSetu — Appoint My Doctors",
+      "companylogo": asset("medisetu.webp"),
       "role": "Backend Developer Intern",
       "date": "February – June 2026",
       "desc": "Modular backend architecture for an ABHA-ready healthcare platform.",
@@ -116,6 +123,7 @@ export const bigProjects = {
   "projects": [
     {
       "projectName": "AppointMyDoctor",
+      "image": asset("appoint-my-doctor.webp"),
       "stack": "React Native · Node.js · PostgreSQL",
     "projectDesc": "Healthcare appointment platform. REST APIs, mobile redesign and feature integration.",
       "footerLink": [
@@ -127,6 +135,7 @@ export const bigProjects = {
     },
     {
       "projectName": "JUPU Dating",
+      "image": asset("jupu.webp"),
       "stack": "Backend development",
     "projectDesc": "Backend contributions to a university dating application serving 250+ users.",
       "footerLink": [

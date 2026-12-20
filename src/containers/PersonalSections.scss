@@ -59,3 +59,12 @@
 .article-copy h2 {font-size:22px;line-height:1.4;}
 .article-copy p {font-size:14px;}
 @media(max-width:700px){.article-list{grid-template-columns:1fr;}.portfolio-about .story-card:nth-child(2){grid-template-columns:1fr;}.story-card:nth-child(2) .story-photo,.story-card:nth-child(2) .story-copy{grid-column:auto;grid-row:auto;}}
+
+/* Caricatures: restrained motion, no additional cards. */
+.story-photo.story-caricature {aspect-ratio:1;object-fit:contain;border-radius:0;max-width:280px;justify-self:center;}
+.developer-caricature {animation:caricature-float 5s ease-in-out infinite;}
+.personal-caricature {transform-origin:50% 0;animation:caricature-sway 6s ease-in-out infinite;}
+@keyframes caricature-float {0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes caricature-sway {0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+@media(max-width:700px){.story-photo.story-caricature{max-width:190px;animation:none;}}
+@media(prefers-reduced-motion:reduce){.story-photo.story-caricature{animation:none;}}

@@ -103,3 +103,111 @@
 #skills {
   padding-top: 32px;
 }
+
+/* Opening screens: final mobile layout, loaded after component styles. */
+@media (max-width: 768px) {
+  .splash-container {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 20px;
+    gap: 20px;
+  }
+  .splash-container .splash-animation-container {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    max-height: 45vh;
+  }
+  .splash-container .splash-animation-container svg {
+    display: block;
+    width: 100%;
+    max-height: 45vh;
+  }
+  .splash-container .splash-title-container {
+    width: 100%;
+    text-align: center;
+    font-size: clamp(18px, 6vw, 28px);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+  .splash-container .splash-title {
+    padding: 0 5px;
+  }
+  .headroom-wrapper {
+    max-height: none;
+  }
+  header.header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px 16px;
+    gap: 0 8px;
+  }
+  header.header .logo {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+    margin: 0;
+    float: none;
+    font-size: clamp(14px, 4.5vw, 22px);
+    white-space: normal;
+    line-height: 1.3;
+  }
+  header.header .logo-name {
+    padding: 0 4px;
+  }
+  header.header .menu-icon {
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    float: none;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+  }
+  header.header .menu {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    max-height: 0;
+  }
+  header.header .menu-btn:checked ~ .menu {
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+  #greeting.greet-main {
+    padding: 24px 20px;
+  }
+  #greeting .greeting-text-div .button-greeting-div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    width: 100%;
+    max-width: 300px;
+    margin: 24px auto 0;
+  }
+  #greeting .greeting-text-div .button-greeting-div > *,
+  #greeting .greeting-text-div .button-greeting-div .download-link-button > div {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+  }
+  #greeting .greeting-text-div .button-greeting-div .main-button {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 14px 12px;
+    font-size: 14px;
+    line-height: 1.4;
+    white-space: normal;
+  }
+}

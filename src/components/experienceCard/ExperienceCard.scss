@@ -165,3 +165,5 @@
 .experience-text-details ul {padding-left:1.2rem;margin-bottom:0;}
 .experience-roundedimg {width:4rem;height:4rem;top:3.5rem;}
 .experience-banner:has(.experience-roundedimg) + .experience-text-details {margin-top:2rem;}
+
+.experience-roundedimg {object-fit:contain;background:white;box-sizing:border-box;padding:8px;}

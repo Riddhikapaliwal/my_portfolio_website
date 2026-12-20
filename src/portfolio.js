@@ -316,6 +316,7 @@ export const isHireable = false;
 export const personalProjects = [
   {
     "projectName": "AntiU",
+    "image": asset("antiu.png"),
     "stack": "React · Node.js · Express · PostgreSQL · Tailwind",
     "projectDesc": "Campus networking platform for discovering peers, sharing posts and exchanging skills.",
     "footerLink": [
@@ -331,6 +332,7 @@ export const personalProjects = [
   },
   {
     "projectName": "Real-Time Messenger",
+    "image": asset("messenger.png"),
     "stack": "Next.js · TypeScript · Prisma · MongoDB · Pusher",
     "projectDesc": "Real-time private and group messaging with presence, read receipts and OAuth.",
     "footerLink": [
@@ -346,6 +348,7 @@ export const personalProjects = [
   },
   {
     "projectName": "Sable & Syn",
+    "image": asset("sable-sin.png"),
     "stack": "JavaScript · Generative AI",
     "projectDesc": "Interactive 3D fashion showroom built through AI-assisted development.",
     "footerLink": [

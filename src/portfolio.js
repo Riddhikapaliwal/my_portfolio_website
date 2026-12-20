@@ -1,6 +1,6 @@
 import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation";
-export const asset = name => (process.env.PUBLIC_URL || "") + "/portfolio-assets/public/portfolio-assets/" + name;
+export const asset = name => (process.env.PUBLIC_URL || "") + "/portfolio-assets/" + name;
 export const splashScreen = {enabled:true, animation:splashAnimation,duration:2000};
 export const illustration = {animated:true};
 export const greeting = {
@@ -59,7 +59,7 @@ export const workExperiences = {
   "display": true,
   "experience": [
     {
-      "company": "MediSetu — Appoint My Doctors",
+      "company": "Appoint My Doctors",
       "companylogo": asset("medisetu.png"),
       "role": "Full Stack Web & App Developer",
       "date": "November 2026 – Present",
@@ -70,7 +70,7 @@ export const workExperiences = {
       ]
     },
     {
-      "company": "MediSetu — Appoint My Doctors",
+      "company": "Appoint My Doctors",
       "companylogo": asset("medisetu.png"),
       "role": "Backend Developer Intern",
       "date": "February – June 2026",

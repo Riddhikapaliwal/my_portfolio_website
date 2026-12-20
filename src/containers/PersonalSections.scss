@@ -79,3 +79,10 @@
 @keyframes avatar-hang{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
 @media(max-width:700px){.story-card:nth-child(2) .story-avatar{grid-column:auto;grid-row:auto;}.story-avatar{max-width:190px;}.avatar-hanging{animation:none;}}
 @media(prefers-reduced-motion:reduce){.avatar-hanging{animation:none;}.avatar-playful{transition:none;}}
+
+#certifications .cert-group {margin:36px 0 0;}
+#certifications .cert-group + .cert-group {margin-top:56px;padding-top:28px;border-top:1px solid rgba(128,128,128,.25);}
+.cert-group-heading {font-size:25px;font-weight:600;line-height:1.35;margin:0 0 24px;color:#55198b;}
+.dark-mode .cert-group-heading {color:#d1b0f5;}
+#certifications .achievement-cards-div {gap:22px;}
+@media(max-width:768px){.cert-group-heading{font-size:21px;}#certifications .cert-group + .cert-group{margin-top:36px;}}
